@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio | Security & Cloud Ops</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .gradient-text {
+            background: linear-gradient(to right, #3b82f6, #06b6d4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        @keyframes floatUp {
+            0% { transform: translateY(0) translateX(0); opacity: 0; }
+            10% { opacity: 0.4; }
+            90% { opacity: 0.4; }
+            100% { transform: translateY(-125vh) translateX(var(--sway)); opacity: 0; }
+        }
+        .balloon {
+            position: fixed;
+            bottom: -15%;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: -1;
+            filter: blur(20px);
+            animation: floatUp linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-[#030712] text-slate-200 font-sans leading-normal selection:bg-blue-500/30">
+
+    <!-- Balloon Background Container -->
+    <div id="balloon-container" class="fixed inset-0 overflow-hidden pointer-events-none z-[-1]"></div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-slate-950/70 backdrop-blur-xl border-b border-slate-800/50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tight">DURKC <span class="text-blue-600">TECH</span></span>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#about" class="text-slate-400 hover:text-white transition">About</a>
+                <a href="#expertise" class="text-slate-400 hover:text-white transition">Expertise</a>
+                <a href="#projects" class="text-slate-400 hover:text-white transition">Projects</a>
+                <a href="#contact" class="px-4 py-2 bg-blue-600/20 border border-blue-500/50 text-blue-400 rounded-lg hover:bg-blue-600 hover:text-white transition shadow-[0_0_15px_rgba(59,130,246,0.3)]">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / About Section -->
+    <section id="about" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/3 mb-10 md:mb-0">
+                <img src="./uploads/99748cb71cfa4dc8b31a3242c57645d0_0 (1).jpg" alt="Profile Picture" class="rounded-full shadow-2xl border-4 border-white mx-auto w-64 h-64 object-cover">
+            </div>
+            <div class="md:w-2/3 md:pl-16">
+                <h1 class="text-5xl font-extrabold mb-4">Hi, I'm <span class="gradient-text">Durkc</span></h1>
+                <p class="text-xl text-slate-400 mb-6 italic">CEH Certified Security Professional & Cloud Architect.</p>
+                <p class="text-lg text-slate-300 leading-relaxed mb-8">
+                    I specialize in building resilient digital infrastructures. With deep roots in <strong>Secure Programming</strong> and <strong>Network Operations</strong>, I help businesses audit their security posture and migrate safely to the cloud. My mission is to bridge the gap between high-performance networking and ironclad security.
+                </p>
+                <div class="flex space-x-4">
+                    <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-semibold">#Networking</span>
+                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-semibold">#CEH</span>
+                    <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-semibold">#CloudOps</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Expertise & Services -->
+    <section id="expertise" class="py-20 bg-slate-900/30">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Core Expertise & Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Expertise Card 1 -->
+                <div class="bg-white/5 backdrop-blur-md p-8 rounded-2xl border border-white/10 hover:border-blue-500/50 transition duration-300">
+                    <div class="text-blue-600 text-3xl mb-4"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Security Auditing</h3>
+                    <p class="text-slate-400">Comprehensive vulnerability assessments and penetration testing to keep your data safe.</p>
+                </div>
+                <!-- Expertise Card 2 -->
+                <div class="bg-white/5 backdrop-blur-md p-8 rounded-2xl border border-white/10 hover:border-blue-500/50 transition duration-300">
+                    <div class="text-blue-600 text-3xl mb-4"><i class="fas fa-code"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Secure Programming</h3>
+                    <p class="text-slate-400">Developing applications with security in mind from the first line of code to deployment.</p>
+                </div>
+                <!-- Expertise Card 3 -->
+                <div class="bg-white/5 backdrop-blur-md p-8 rounded-2xl border border-white/10 hover:border-blue-500/50 transition duration-300">
+                    <div class="text-blue-600 text-3xl mb-4"><i class="fas fa-cloud"></i></div>
+                    <h3 class="text-xl font-bold mb-2">Cloud & Network Ops</h3>
+                    <p class="text-slate-400">Designing and maintaining scalable cloud infrastructures and high-availability networks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Showcase -->
+    <section id="projects" class="py-20">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12">Project Showcase</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="group relative overflow-hidden rounded-xl bg-gray-900 aspect-video">
+                    <img src="./uploads/file_00000000a4bc71fd9ae05a7d98fb06cb.png" class="object-cover w-full h-full opacity-50 group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 p-8 flex flex-col justify-end">
+                        <h3 class="text-white text-2xl font-bold">Network Intrusion Detection System</h3>
+                        <p class="text-gray-300">Custom IDS built with Python and Snort rules.</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl bg-gray-900 aspect-video">
+                    <img src="./uploads/file_000000006be071f8b3b2bd05f74a995a (1).png" class="object-cover w-full h-full opacity-50 group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 p-8 flex flex-col justify-end">
+                        <h3 class="text-white text-2xl font-bold">Cloud Migration for FinTech</h3>
+                        <p class="text-gray-300">Migrating legacy infrastructure to AWS with zero downtime.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-blue-600/10 border-y border-blue-500/20">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">What Clients Say</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white/5 backdrop-blur-lg p-8 rounded-2xl border border-white/10">
+                    <p class="italic mb-4">"A top-tier security expert. They identified vulnerabilities we didn't even know existed."</p>
+                    <p class="font-bold">- CTO, TechFlow Systems</p>
+                </div>
+                <div class="bg-white/5 backdrop-blur-lg p-8 rounded-2xl border border-white/10">
+                    <p class="italic mb-4">"Reliable cloud architecture and excellent communication throughout the project."</p>
+                    <p class="font-bold">- Founder, SecurePay Inc.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-20">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="bg-white/5 backdrop-blur-xl shadow-2xl rounded-3xl p-8 md:p-12 border border-white/10">
+                <h2 class="text-3xl font-bold mb-8">Get In Touch</h2>
+                <form action="#" method="POST" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-400 mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition text-white" placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-400 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition text-white" placeholder="john@example.com">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-400 mb-2">Message</label>
+                        <textarea rows="4" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition text-white" placeholder="How can I help you?"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white font-bold py-4 rounded-xl hover:bg-blue-700 transition shadow-lg shadow-blue-600/20">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+            <p class="text-slate-500">&copy; 2024 DURKC TECH. All rights reserved. | Security Focused</p>
+            <div class="flex items-center space-x-3 text-sm text-slate-400">
+                <div class="flex items-center space-x-2">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                    </span>
+                    <span>System Status: <span class="text-green-400 font-medium">Operational</span></span>
+                </div>
+                <span class="text-slate-600 hidden md:inline">|</span>
+                <span id="current-time" class="font-mono"></span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const container = document.getElementById('balloon-container');
+        const colors = ['#3b82f6', '#06b6d4', '#8b5cf6', '#6366f1']; // Theme-matching colors
+        
+        for (let i = 0; i < 100; i++) {
+            const balloon = document.createElement('div');
+            balloon.className = 'balloon';
+            
+            const size = Math.random() * 80 + 40 + 'px';
+            const sway = (Math.random() * 300 - 150) + 'px';
+            
+            balloon.style.width = size;
+            balloon.style.height = size;
+            balloon.style.left = Math.random() * 100 + 'vw';
+            balloon.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            balloon.style.animationDuration = Math.random() * 20 + 15 + 's';
+            balloon.style.animationDelay = Math.random() * 25 + 's';
+            balloon.style.setProperty('--sway', sway);
+            
+            container.appendChild(balloon);
+        }
+
+        function updateClock() {
+            const now = new Date();
+            const timeString = now.toLocaleTimeString();
+            const timeElement = document.getElementById('current-time');
+            if (timeElement) timeElement.innerText = timeString;
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>
